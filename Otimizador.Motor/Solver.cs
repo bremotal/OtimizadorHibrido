@@ -1,5 +1,6 @@
 using MathNet.Numerics.LinearAlgebra;
-namespace OtimizadorHibrido;
+using Otimizador.Core;
+namespace Otimizador.Motor;
 
 public class NewtonContinuoSolver
 {

@@ -1,6 +1,6 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
-namespace OtimizadorHibrido.Expressoes;
+namespace Otimizador.Expressoes;
 
 public class TabelaTags
 {
@@ -12,6 +12,12 @@ public class TabelaTags
             throw new FormatException($"TAG inválida: '{tag}' (use letras, números e _, começando por letra).");
         if (Fun.Aridade.ContainsKey(tag)) throw new FormatException($"TAG '{tag}' é nome de função.");
         if (!tags.TryAdd(tag, no)) throw new FormatException($"TAG repetida: '{tag}'.");
+    }
+
+    public bool TryAdicionar(string tag, No no)
+    {
+        if (!Regex.IsMatch(tag, "^[A-Za-z][A-Za-z0-9_]*$") || Fun.Aridade.ContainsKey(tag)) return false;
+        return tags.TryAdd(tag, no);
     }
 
     public No Buscar(string tag) =>

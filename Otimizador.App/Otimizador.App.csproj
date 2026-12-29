@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Otimizador.App</RootNamespace>
+    <AssemblyName>Otimizador.App</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Otimizador.Core\Otimizador.Core.csproj" />
+    <ProjectReference Include="..\Otimizador.Expressoes\Otimizador.Expressoes.csproj" />
+    <ProjectReference Include="..\Otimizador.Motor\Otimizador.Motor.csproj" />
+    <ProjectReference Include="..\Otimizador.Modelos\Otimizador.Modelos.csproj" />
+  </ItemGroup>
+</Project>

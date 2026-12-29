@@ -1,5 +1,6 @@
 using MathNet.Numerics.LinearAlgebra;
-namespace OtimizadorHibrido;
+using Otimizador.Core;
+namespace Otimizador.Motor;
 
 // Trabalha em variáveis normalizadas [0,1]
 public static class DerivadorNumerico

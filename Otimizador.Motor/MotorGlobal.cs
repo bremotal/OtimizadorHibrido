@@ -1,5 +1,6 @@
 using MathNet.Numerics.LinearAlgebra;
-namespace OtimizadorHibrido;
+using Otimizador.Core;
+namespace Otimizador.Motor;
 
 public record Solucao(double[] X, double F, double Viol, int Avaliacoes);
 

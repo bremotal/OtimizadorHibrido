@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="OtimizadorHibrido.csproj" />
+  <Project Path="Otimizador.Core/Otimizador.Core.csproj" />
+  <Project Path="Otimizador.Expressoes/Otimizador.Expressoes.csproj" />
+  <Project Path="Otimizador.Motor/Otimizador.Motor.csproj" />
+  <Project Path="Otimizador.Modelos/Otimizador.Modelos.csproj" />
+  <Project Path="Otimizador.App/Otimizador.App.csproj" />
+  <Project Path="Otimizador.Testes/Otimizador.Testes.csproj" />
 </Solution>

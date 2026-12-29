@@ -1,6 +1,6 @@
-namespace OtimizadorHibrido.Expressoes;
+namespace Otimizador.Expressoes;
 
-// Árvore de expressão. A v3 acrescentará a avaliação intervalar aqui.
+// Árvore de expressão: a mesma estrutura serve à avaliação numérica e à intervalar.
 public abstract record No { public abstract double Avaliar(double[] x); }
 public sealed record Num(double V) : No { public override double Avaliar(double[] x) => V; }
 public sealed record Var(int I) : No { public override double Avaliar(double[] x) => x[I]; }
